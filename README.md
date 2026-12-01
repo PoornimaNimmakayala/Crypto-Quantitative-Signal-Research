@@ -16,3 +16,23 @@ python analysis.py
 ```
 
 `python analysis.py --smoke-test` runs synthetic data in a separate directory. Real results are not included until the data run succeeds. Outputs: `metrics.csv`, `evaluation.csv`, `equity_curves.png`, `drawdowns.png` in `results/`. No raw market data redistributed; consult provider terms before sharing.
+
+## Visual Analysis
+
+### Cumulative Portfolio Performance
+
+![Equity Curves](results/equity_curves.png)
+
+Growth of $1 across six quantitative signals,
+the combined ensemble and the passive BTC/ETH
+benchmark during 2022–2025, incorporating
+10 basis points of transaction costs.
+
+### Maximum Drawdown Comparison
+
+![Maximum Drawdown](results/drawdowns.png)
+
+The combined signal ensemble reduced maximum
+drawdown from 68.44% to 37.10%, representing
+a 45.79% relative reduction against the passive
+benchmark, partly attributable to lower market exposure.
