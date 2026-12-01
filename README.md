@@ -21,7 +21,7 @@ python analysis.py
 
 ### Cumulative Portfolio Performance
 
-![Equity Curves](results/equity_curves.png)
+![Equity Curves](equity_curves.png)
 
 Growth of $1 across six quantitative signals,
 the combined ensemble and the passive BTC/ETH
@@ -30,8 +30,7 @@ benchmark during 2022–2025, incorporating
 
 ### Maximum Drawdown Comparison
 
-![Maximum Drawdown](results/drawdowns.png)
-
+![Maximum Drawdown](drawdowns.png)
 The combined signal ensemble reduced maximum
 drawdown from 68.44% to 37.10%, representing
 a 45.79% relative reduction against the passive
